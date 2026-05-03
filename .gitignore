@@ -1,0 +1,40 @@
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Build / packaging
+build/
+dist/
+*.egg-info/
+
+# Training artifacts
+runs/
+logs/
+checkpoints/
+weights/
+outputs/
+predictions/
+*.pth
+*.pt
+*.ckpt
+*.onnx
+
+# Data caches and arrays
+cache/
+*.npy
+*.npz
+*.h5
+*.pkl
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
